@@ -1,1 +1,1 @@
-# SAMPLE API documentation
+# Sample API documentation
