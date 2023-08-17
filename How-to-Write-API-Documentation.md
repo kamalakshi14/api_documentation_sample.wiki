@@ -11,6 +11,17 @@ Normal principles that are followed in technical writing are applied to APIs doc
 ## Guidelines for writing API Documentation
 
 - Follow standard template for organizing pages
-2. 
+- Use factual writing style. Avoid using adverb and adjectives.
+- Provide complete information about every module of API. 
+- List all error messages in alphabetical order, identify level of the messages and specify some solutions for it.
+- Provide code snippets for methods, resource or function. 
+- Give some examples to state common use case.
+- Provide performance and tuning information .
+- 
+
+
+
+References
+[1] https://document360.com/blog/api-documentation/
 
 
