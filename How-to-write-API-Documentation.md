@@ -38,7 +38,7 @@ In this section, describe more information about method what it does.
 List down all possible error messages that can returned by method with recommended solutions. 
 
 Below given common REST response codes
-- 200 - ok
+- 200 - ok (Request accepted )
  
 
 
