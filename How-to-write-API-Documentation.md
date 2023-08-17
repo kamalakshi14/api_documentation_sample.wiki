@@ -19,7 +19,7 @@ Normal principles that are followed in technical writing are applied to APIs doc
 - Draw some sequence diagrams or flowchart to state work flow of the system.
 - Provide performance and tuning information.
 - Provide contact information for developer in case of any queries or other support.
-- 
+
 
 
 ## References
