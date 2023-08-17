@@ -10,6 +10,7 @@ Normal principles that are followed in technical writing are applied to APIs doc
 
 ## Guidelines for writing API Documentation
 
-1. Follow standard template for organizing pages
+- Follow standard template for organizing pages
+2. 
 
 
