@@ -16,12 +16,15 @@ Normal principles that are followed in technical writing are applied to APIs doc
 - List all error messages in alphabetical order, identify level of the messages and specify some solutions for it.
 - Provide code snippets for methods, resource or function. 
 - Give some examples to state common use case.
-- Provide performance and tuning information .
+- 
+- Provide performance and tuning information.
+- Give point contact information for developer in case of any queries or other support.
 - 
 
 
 
 ## References
 [1] https://document360.com/blog/api-documentation/
+[2] https://assets.madcapsoftware.com/white-papers/White_Paper-The_Definitive_Guide_to_Creating_API_Documentation.pdf
 
 
