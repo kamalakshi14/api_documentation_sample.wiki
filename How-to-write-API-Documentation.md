@@ -16,11 +16,10 @@ Normal principles that are followed in technical writing are applied to APIs doc
 - List all error messages in alphabetical order, identify level of the messages and specify some solutions for it.
 - Provide code snippets for methods, resource or function. 
 - Give some examples to state common use case.
-- 
+- Draw some sequence diagrams or flowchart to state work flow of the system.
 - Provide performance and tuning information.
 - Give point contact information for developer in case of any queries or other support.
 - 
-
 
 
 ## References
