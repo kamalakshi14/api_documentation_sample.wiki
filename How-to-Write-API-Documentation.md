@@ -6,4 +6,10 @@ API stands for application programming interface. API is used to communicate bet
 
 API documentation helps to increase API adoption. API documentation is documentation of functionality and usability of API. This can be considered as reference manual or guide that gives all information you need to work with it. 
 
-Normal principles that are followed in technical writing are 
+Normal principles that are followed in technical writing are applied to APIs documentation as well. Mainly three basic principles such as clear, concise and consistent writing.
+
+## Guidelines for writing API Documentation
+
+1. Follow standard template for organizing pages
+
+
