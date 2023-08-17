@@ -2,3 +2,8 @@
 
 API stands for application programming interface. API is used to communicate between two different software's. Two software's can interact to each other with help of API. This interface gives platform to process data transfers and functionalities for other third-party developers or different companies.
 
+## API Documentation 
+
+API documentation helps to increase API adoption. API documentation is documentation of functionality and usability of API. This can be considered as reference manual or guide that gives all information you need to work with it. 
+
+Normal principles that are followed in technical writing are 
