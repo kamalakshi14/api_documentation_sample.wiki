@@ -21,7 +21,11 @@ Normal principles that are followed in technical writing are applied to APIs doc
 - Provide performance and tuning information.
 - Provide contact information for developer in case of any queries or other support.
 
+## API Template 
 
+For most of the API documentation follow template or similar organizational structure of API modules. This templates includes methods, functions or resources.
+
+- METHOD_NAME
 
 
 ## References
