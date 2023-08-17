@@ -34,6 +34,8 @@ Provide the code snippet of actual method call.
 ### Description
 In this section, describe more information about method what it does. 
 
+### Error Messages 
+
 
 
 ## References
@@ -42,5 +44,7 @@ In this section, describe more information about method what it does.
 [2] https://assets.madcapsoftware.com/white-papers/White_Paper-The_Definitive_Guide_to_Creating_API_Documentation.pdf
 
 [3] https://blog.hubspot.com/website/api-documentation
+
+[4] https://stripe.com/docs/api/
 
 
