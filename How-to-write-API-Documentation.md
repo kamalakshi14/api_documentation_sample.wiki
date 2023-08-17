@@ -24,6 +24,7 @@ Normal principles that are followed in technical writing are applied to APIs doc
 
 ## References
 [1] https://document360.com/blog/api-documentation/
+
 [2] https://assets.madcapsoftware.com/white-papers/White_Paper-The_Definitive_Guide_to_Creating_API_Documentation.pdf
 
 
