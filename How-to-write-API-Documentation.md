@@ -26,11 +26,21 @@ Normal principles that are followed in technical writing are applied to APIs doc
 For most of the API documentation follow template or similar organizational structure of API modules. This templates includes methods, functions or resources.
 
 - METHOD_NAME
+Each method should have meaningful name. Meaningful name give developer insight about method. This includes description of method about what method does. Each method should start from the new page, this will be easy for developer to understand easily.
+
+- Syntax
+Provide the code snippet of actual method call.
+
+- Description
+In this section, describe more information about method what it does. 
+
 
 
 ## References
 [1] https://document360.com/blog/api-documentation/
 
 [2] https://assets.madcapsoftware.com/white-papers/White_Paper-The_Definitive_Guide_to_Creating_API_Documentation.pdf
+
+[3] https://blog.hubspot.com/website/api-documentation
 
 
