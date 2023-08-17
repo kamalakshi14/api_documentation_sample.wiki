@@ -17,8 +17,10 @@ Normal principles that are followed in technical writing are applied to APIs doc
 - Provide code snippets for methods, resource or function. 
 - Give some examples to state common use case.
 - Draw some sequence diagrams or flowchart to state work flow of the system.
+- Provide "Getting started Guide" to get them start with APIs.
 - Provide performance and tuning information.
 - Provide contact information for developer in case of any queries or other support.
+
 
 
 
