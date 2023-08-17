@@ -21,7 +21,7 @@ Normal principles that are followed in technical writing are applied to APIs doc
 
 
 
-References
+## References
 [1] https://document360.com/blog/api-documentation/
 
 
