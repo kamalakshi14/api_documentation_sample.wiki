@@ -47,7 +47,6 @@ This is actual method call syntax.
         return new ResponseEntity<>(aPIResponseDto, HttpStatus.OK);
     }`
 
-![image](https://github.com/kamalakshi14/api_documentation_sample/assets/135496842/bc1c36cd-13ea-44e3-9c52-ccdb1fa23473)
 
 Example of request and response to method
 
