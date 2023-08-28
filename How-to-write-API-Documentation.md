@@ -64,12 +64,15 @@ GET_Employee method gives the details of employee like firstname, LastName, emai
 List all the parameters present in the method, in order of they appear in syntax.
 
 Parameter 1 - Data Type
+
 Write what parameter does in this method. Optional/required. Examples.
 
 Parameter 2 - Data Type
+
 Write what parameter does in this method. Optional/required. Examples.
 
 Id - Integer
+
 Id is the employee identifier. This field uniquely identifies employee.  
  
 ### Return Value 
