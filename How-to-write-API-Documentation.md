@@ -10,7 +10,7 @@ Normal principles that are followed in technical writing are applied to APIs doc
 
 ## Guidelines for writing API Documentation
 
-- Follow standard template for organizing pages
+- Follow standard template for organizing pages.
 - Use factual writing style. Avoid using adverb and adjectives.
 - Provide complete information about every module of API. 
 - List all error messages in alphabetical order, identify level of the messages and specify some solutions for it.
@@ -32,7 +32,23 @@ Each method should have meaningful name. Meaningful name give developer insight 
 Provide the code snippet of actual method call.
 
 ### Description
-In this section, describe more information about method what it does. 
+In this section, describe more information about method what it does. Describe functionalities and features available in each method. 
+
+### Parameters 
+List all the parameters present in the method, in order of they appear in syntax.
+
+Parameter 1 - Data Type
+Write what parameter does in this method. Optional/required. Examples.
+
+Parameter 2 - Data Type
+Write what parameter does in this method. Optional/required. Examples.
+ 
+### Return Value 
+Return value is value returned by method.
+
+return_value - Data Type
+Describe return value.
+
 
 ### Error Messages 
 List down all possible error messages that can returned by method with recommended solutions. 
