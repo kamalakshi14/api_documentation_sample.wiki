@@ -76,25 +76,35 @@ Given some examples of return type
 	
 - id - Long
 
-id denotes employee id.
+This parameter is employee id. Uniquely identifies employee.
 
 - firstName - String
 
-This is first name of employee
+This is first name of the employee.
 
 - lastName - String
 
+This is last name of the employee.
+
 - email - String
+
+This is email of the employee.
 
 - departmentCode - String
 
+This is department code.
+
 - organizationCode - String 
+
+This is organization code. 
 
 - departmentName - String 
 
- departmentDescription - String
+This is department Name.
 
- departmentCode - String
+- departmentDescription - String
+
+This is department description. 
 	
 
 ### Error Messages 
