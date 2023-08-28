@@ -35,7 +35,7 @@ GET_Employee
 ### Syntax
 Provide the code snippet of actual method call.
 
-This is the below actual method call syntax.
+This is actual method call syntax.
 
 ![image](https://github.com/kamalakshi14/api_documentation_sample/assets/135496842/bc1c36cd-13ea-44e3-9c52-ccdb1fa23473)
 
