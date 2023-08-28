@@ -37,6 +37,16 @@ Provide the code snippet of actual method call.
 
 This is actual method call syntax.
 
+`    // Build Get Employee REST API
+    @GetMapping("{id}")
+    @Operation(summary = "Get Employee By Employee Id REST API", 
+    description = "Get Employee By Employee Id REST API is used to get a single Employee from the database")
+	@ApiResponse(responseCode = "200", description = "HTTP Status 200 SUCCESS")
+    public ResponseEntity<APIResponseDto> getEmployee(@PathVariable("id") Long employeeId){
+    	APIResponseDto aPIResponseDto = employeeService.getEmployeeById(employeeId);
+        return new ResponseEntity<>(aPIResponseDto, HttpStatus.OK);
+    }`
+
 ![image](https://github.com/kamalakshi14/api_documentation_sample/assets/135496842/bc1c36cd-13ea-44e3-9c52-ccdb1fa23473)
 
 Example of request and response to method
