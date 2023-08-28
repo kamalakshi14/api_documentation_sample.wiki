@@ -28,6 +28,10 @@ For most of the API documentation follow template or similar organizational stru
 ### Method_Name
 Each method should have meaningful name. Meaningful name give developer insight about method. This includes description of method about what method does. Each method should start from the new page, this will be easy for developer to understand easily.
 
+Example 
+GET_Employee
+
+
 ### Syntax
 Provide the code snippet of actual method call.
 
@@ -45,6 +49,8 @@ Example of request and response to method
 ### Description
 In this section, describe more information about method what it does. Describe functionalities and features available in each method. Developers are more interested in this section. 
 
+GET_Employee method gives the details of employee like firstname, LastName, email, departmentCode and organizationCode.
+
 ### Parameters 
 List all the parameters present in the method, in order of they appear in syntax.
 
@@ -53,13 +59,29 @@ Write what parameter does in this method. Optional/required. Examples.
 
 Parameter 2 - Data Type
 Write what parameter does in this method. Optional/required. Examples.
+
+Id - Integer
+Id is the employee identifier. This field uniquely identifies employee.  
  
 ### Return Value 
 Return value is value returned by method.
-
 return_value - Data Type
 Describe return value.
 
+![image](https://github.com/kamalakshi14/api_documentation_sample/assets/135496842/a1122cb2-ae66-4b77-a3ca-31074e2e3d7d)
+
+Given some examples of return type  	
+  id - Long
+  firstName - String
+  lastName - String
+  email - String
+  departmentCode - String
+  organizationCode - String 
+
+ departmentName - String 
+ departmentDescription - String
+ departmentCode - String
+	
 
 ### Error Messages 
 List down all possible error messages that can returned by method with recommended solutions. 
@@ -71,8 +93,6 @@ Common REST response codes
 - 401 - Authorization error
 - 404 - Resource not found
 - 500 - Internal server error
- 
-
 
 
 ## References
