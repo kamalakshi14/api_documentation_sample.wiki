@@ -74,14 +74,22 @@ Describe return value.
 
 Given some examples of return type  	
   id - Long
+
+id denotes employee id.
   firstName - String
+
   lastName - String
+
   email - String
+
   departmentCode - String
+
   organizationCode - String 
 
  departmentName - String 
+
  departmentDescription - String
+
  departmentCode - String
 	
 
