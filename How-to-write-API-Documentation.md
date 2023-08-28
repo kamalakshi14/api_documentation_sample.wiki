@@ -72,10 +72,13 @@ Describe return value.
 
 ![image](https://github.com/kamalakshi14/api_documentation_sample/assets/135496842/a1122cb2-ae66-4b77-a3ca-31074e2e3d7d)
 
-Given some examples of return type  	
+Given some examples of return type  
+	
 - id - Long
 id denotes employee id.
+
 - firstName - String
+This is first name of employee
 
 - lastName - String
 
