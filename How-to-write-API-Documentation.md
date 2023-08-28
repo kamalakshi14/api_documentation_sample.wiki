@@ -53,7 +53,7 @@ Describe return value.
 ### Error Messages 
 List down all possible error messages that can returned by method with recommended solutions. 
 
-Below given common REST response codes
+Common REST response codes 
 - 200 - ok (Request accepted )
  
 
