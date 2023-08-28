@@ -29,7 +29,7 @@ For most of the API documentation follow template or similar organizational stru
 Each method should have meaningful name. Meaningful name give developer insight about method. This includes description of method about what method does. Each method should start from the new page, this will be easy for developer to understand easily.
 
 Example 
-GET_Employee
+Getemployee
 
 
 ### Syntax
