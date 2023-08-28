@@ -31,8 +31,11 @@ Each method should have meaningful name. Meaningful name give developer insight 
 ### Syntax
 Provide the code snippet of actual method call.
 
+![image](https://github.com/kamalakshi14/api_documentation_sample/assets/135496842/bc1c36cd-13ea-44e3-9c52-ccdb1fa23473)
+
+
 ### Description
-In this section, describe more information about method what it does. Describe functionalities and features available in each method. 
+In this section, describe more information about method what it does. Describe functionalities and features available in each method. Developers are more interested in this section. 
 
 ### Parameters 
 List all the parameters present in the method, in order of they appear in syntax.
@@ -55,6 +58,11 @@ List down all possible error messages that can returned by method with recommend
 
 Common REST response codes 
 - 200 - ok (Request accepted )
+- 201 - Create (Resource created)
+- 400 - Bad Request
+- 401 - Authorization error
+- 404 - Resource not found
+- 500 - Internal server error
  
 
 
